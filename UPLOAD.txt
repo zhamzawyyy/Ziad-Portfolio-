@@ -1,0 +1,12 @@
+GitHub Pages
+1. Unzip. Open your My-Portfolio repository on GitHub (keep a backup branch first).
+2. Add file > Upload files. Drag everything INSIDE the folder, including img. Commit changes.
+3. Wait a few minutes, open https://zhamzawyyy.github.io/My-Portfolio/ and reload twice.
+
+Cloudflare Pages
+Workers & Pages > your project > Create new deployment > drag the zip or folder.
+
+Settings (in index.html)
+- Formspree: put your form ID in CFG.formspree.
+- Hours: see the function slots() (1080 = 18:00, 1320 = 22:00 Cairo time).
+- After changing files, change zs-v1 in sw.js to zs-v2.
